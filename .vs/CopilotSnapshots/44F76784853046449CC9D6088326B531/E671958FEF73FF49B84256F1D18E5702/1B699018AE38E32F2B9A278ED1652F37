@@ -1,0 +1,97 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* Home page scoped dark theme and neon accents */
+.home-page {
+  color: #ffffff;
+}
+
+.home-page .container {
+  background: #0b0b0b; /* dark background for home area */
+  padding: 2rem;
+  border-radius: 6px;
+}
+
+.home-page .card {
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid rgba(255,0,0,0.06);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+/* neon glow from beneath the card */
+.home-page .card::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: -12px;
+  height: 12px;
+  background: radial-gradient(closest-side, rgba(255,30,30,0.35), rgba(255,30,30,0.08), transparent);
+  filter: blur(8px);
+  z-index: 0;
+}
+
+.home-page .card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Car button: solid red with white text */
+.home-page .btn-neon {
+  background-color: #ff1e1e;
+  border-color: #ff1e1e;
+  color: #ffffff;
+}
+
+.home-page .btn-neon:hover {
+  background-color: #ff4747;
+  border-color: #ff4747;
+}
+
+/* Fabricante button: outline red, transparent fill */
+.home-page .btn-outline-neon {
+  background: transparent;
+  color: #ff1e1e;
+  border: 1.5px solid #ff1e1e;
+}
+
+.home-page .btn-outline-neon:hover {
+  background: rgba(255,30,30,0.04);
+}
+
+/* Ensure equal heights in cards */
+.home-page .card .card-title {
+  font-weight: 600;
+}
+

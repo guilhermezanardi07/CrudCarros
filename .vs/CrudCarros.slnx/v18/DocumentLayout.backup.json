@@ -1,0 +1,251 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\wwwroot\\css\\estilo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\wwwroot\\css\\estilo.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\views\\carroes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\views\\carroes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\views\\carroes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\views\\carroes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\controllers\\carroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\controllers\\carroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\migrations\\20260417201302_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\migrations\\20260417201302_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\models\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\models\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\controllers\\fabricantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\controllers\\fabricantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|d:\\00fatec\\1ano\\welington\\tec. avan\u00E7. prog\\1 bimestre\\atv-carros\\crudcarros\\crudcarros\\models\\fabricante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48743849-0B91-A72F-CF4C-17F8668C546C}|CrudCarros\\CrudCarros.csproj|solutionrelative:crudcarros\\models\\fabricante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "estilo.css",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\wwwroot\\css\\estilo.css",
+              "RelativeDocumentMoniker": "CrudCarros\\wwwroot\\css\\estilo.css",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\wwwroot\\css\\estilo.css",
+              "RelativeToolTip": "CrudCarros\\wwwroot\\css\\estilo.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-22T11:01:30.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudCarros\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudCarros\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAABBwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T21:17:40.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Carroes\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudCarros\\Views\\Carroes\\Index.cshtml",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Carroes\\Index.cshtml",
+              "RelativeToolTip": "CrudCarros\\Views\\Carroes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T21:07:49.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Carroes\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudCarros\\Views\\Carroes\\Create.cshtml",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Carroes\\Create.cshtml",
+              "RelativeToolTip": "CrudCarros\\Views\\Carroes\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAIBJwDAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T21:06:39.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CarroesController.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Controllers\\CarroesController.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Controllers\\CarroesController.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Controllers\\CarroesController.cs",
+              "RelativeToolTip": "CrudCarros\\Controllers\\CarroesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T20:26:28.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudCarros\\appsettings.json",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\appsettings.json",
+              "RelativeToolTip": "CrudCarros\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T19:43:20.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudCarros\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CrudCarros\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAABBwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T20:51:04.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CrudCarros\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CrudCarros\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-17T21:34:41.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Program.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Program.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Program.cs",
+              "RelativeToolTip": "CrudCarros\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:58:18.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260417201302_Inicial.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Migrations\\20260417201302_Inicial.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Migrations\\20260417201302_Inicial.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Migrations\\20260417201302_Inicial.cs",
+              "RelativeToolTip": "CrudCarros\\Migrations\\20260417201302_Inicial.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T20:13:04.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Models\\Carro.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Models\\Carro.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Models\\Carro.cs",
+              "RelativeToolTip": "CrudCarros\\Models\\Carro.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:47:17.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FabricantesController.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Controllers\\FabricantesController.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Controllers\\FabricantesController.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Controllers\\FabricantesController.cs",
+              "RelativeToolTip": "CrudCarros\\Controllers\\FabricantesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T20:45:58.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CrudCarros\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:55:33.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Fabricante.cs",
+              "DocumentMoniker": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Models\\Fabricante.cs",
+              "RelativeDocumentMoniker": "CrudCarros\\Models\\Fabricante.cs",
+              "ToolTip": "D:\\00FATEC\\1ano\\Welington\\Tec. Avan\u00E7. Prog\\1 bimestre\\ATV-CARROS\\CrudCarros\\CrudCarros\\Models\\Fabricante.cs",
+              "RelativeToolTip": "CrudCarros\\Models\\Fabricante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:50:57.201Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

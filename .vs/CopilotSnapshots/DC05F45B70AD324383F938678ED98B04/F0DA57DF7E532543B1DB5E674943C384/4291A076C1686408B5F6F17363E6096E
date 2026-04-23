@@ -1,0 +1,111 @@
+﻿@section Styles {
+    <style>
+    /* Fundo predominante e tipografia */
+    body.home-page {
+        background: #0c1330;
+        color: #ffffff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    /* Cabeçalho (aplicado apenas quando estiver na home) */
+    .home-page .site-header,
+    .home-page header {
+        background: #ff073a; /* vermelho neon */
+        color: #000000; /* texto preto */
+        border-bottom: none;
+    }
+    .home-page .site-header .brand,
+    .home-page header .brand {
+        color: #000000;
+    }
+    .home-page .site-nav a,
+    .home-page header a {
+        color: #000000;
+    }
+
+    /* Área principal da home */
+    .home-page .container-home {
+        margin-top: 60px;
+        text-align: center;
+        padding: 3rem 1rem;
+    }
+
+    .home-page .title-main {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        color: #ffffff;
+    }
+    .home-page .subtitle-main {
+        font-size: 1.1rem;
+        color: rgba(255,255,255,0.85);
+        margin-bottom: 2.5rem;
+    }
+
+    /* Cards: mesmo fundo da página com borda neon vermelha */
+    .home-page .card-home {
+        background: #0c1330; /* mesmo que o fundo */
+        border-radius: 12px;
+        padding: 28px 26px;
+        border: 2px solid #ff073a; /* borda vermelha neon */
+        box-shadow: 0 8px 30px rgba(255, 7, 58, 0.06), inset 0 0 18px rgba(255,7,58,0.03);
+        color: #ffffff;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .home-page .card-home h3,
+    .home-page .card-home p {
+        color: #ffffff;
+    }
+    .home-page .card-home:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 50px rgba(255, 7, 58, 0.12), inset 0 0 20px rgba(255,7,58,0.04);
+    }
+
+    /* Botões nos cards */
+    .home-page .btn-home {
+        padding: 10px 18px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 0.95rem;
+    }
+    /* botão transparente com texto e borda vermelha */
+    .home-page .btn-home.btn-outline-red {
+        background: transparent;
+        color: #ff073a;
+        border: 2px solid #ff073a;
+    }
+    .home-page .btn-home.btn-outline-red:hover {
+        background: rgba(255,7,58,0.06);
+    }
+    /* botão totalmente vermelho, texto com a cor do fundo */
+    .home-page .btn-home.btn-solid-red {
+        background: #ff073a;
+        color: #0c1330;
+        border: 2px solid #ff073a;
+    }
+    .home-page .btn-home.btn-solid-red:hover {
+        filter: brightness(0.95);
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+        .home-page .container-home { padding: 2rem 0.75rem; }
+        .home-page .title-main { font-size: 1.9rem; }
+        .home-page .card-home { margin-bottom: 18px; }
+    }
+
+    /* Rodapé (aplicado somente na home) */
+    .home-page .site-footer,
+    .home-page footer {
+        background: #ff073a;
+        color: #000000;
+        padding: 1rem 0;
+    }
+
+    /* Links na home: garantir contraste quando sobre fundo escuro */
+    .home-page a { color: #ffb3bd; }
+    .home-page a:hover { color: #ffffff; }
+
+    </style>
+}

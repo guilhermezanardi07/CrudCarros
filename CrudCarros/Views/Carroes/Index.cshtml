@@ -1,0 +1,45 @@
+﻿@model IEnumerable<CrudCarros.Models.Carro>
+
+@{
+    ViewData["Title"] = "Carros";
+}
+
+<h1>Lista de Carros</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success">Novo Carro</a>
+</p>
+
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Nome</th>
+            <th>Modelo</th>
+            <th>Valor</th>
+            <th>Cor</th>
+            <th>Placa</th>
+            <th>Fabricante</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Nome</td>
+                <td>@item.Modelo</td>
+                <td>R$ @item.Valor.ToString("F2")</td>
+                <td>@item.Cor</td>
+                <td>@item.Placa</td>
+
+                <td>@item.Fabricante?.Nome</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.CarroId" class="btn btn-sm btn-warning">Editar</a>
+                    <a asp-action="Details" asp-route-id="@item.CarroId" class="btn btn-sm btn-info">Detalhes</a>
+                    <a asp-action="Delete" asp-route-id="@item.CarroId" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
